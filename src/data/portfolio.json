@@ -1,0 +1,103 @@
+{
+  "profile": {
+    "name": "Lakkappa Pujari",
+    "role": "Senior React UI Developer | Front-End Engineer",
+    "tagline": "Front-end engineer with 7+ years of experience building and scaling responsive, accessible web applications with React, TypeScript, and modern JavaScript (ES6+).",
+    "location": "Bengaluru, Karnataka, India",
+    "availability": "7+ Years Experience",
+    "avatar": "/profile.jpeg",
+    "email": "luckypujari5@gmail.com",
+    "phone": "+91 96861 34760",
+    "education": "B.Tech in Computer Science & Engineering — M. S. Ramaiah Institute of Technology, Bengaluru (2018)",
+    "stats": [
+      { "label": "Experience", "value": "7+ Yrs" },
+      { "label": "Enterprise Roles", "value": "4" },
+      { "label": "Graduation", "value": "2018" }
+    ]
+  },
+  "experience": [
+    {
+      "period": "Jun 2025 – Present",
+      "role": "Senior React UI Developer",
+      "company": "Infinite Computer Solutions",
+      "clientProject": "Client: Fiserv | Project: Unified Login",
+      "summary": "Lead front-end development of Unified Login for Fiserv banking applications using React 18, TypeScript, and Redux Toolkit, including MFA flows, threat-matrix monitoring, and a Storybook component library."
+    },
+    {
+      "period": "Feb 2024 – May 2025",
+      "role": "React UI Developer",
+      "company": "IG Infotech (India) Pvt. Ltd",
+      "clientProject": "Product: IG Public Website",
+      "summary": "Built author-configurable React components on a React + AEM stack for spread betting and CFD trading across equities, bonds, and currencies, with live pricing tables, localization, and WCAG 2.1 AA accessibility."
+    },
+    {
+      "period": "Jun 2021 – Jan 2024",
+      "role": "UI Developer (React)",
+      "company": "Fidelity Information Services (FIS)",
+      "clientProject": "Client: T. Rowe Price | Project: Retirement Hardships",
+      "summary": "Built the Retirement Hardships withdrawal experience in React, including a multi-step wizard, eligibility-driven conditional steps, document upload, status timelines, and enterprise security practices."
+    },
+    {
+      "period": "Sep 2018 – May 2021",
+      "role": "Front-End Developer / UI Developer",
+      "company": "Virtusa Consulting Services Pvt Ltd",
+      "clientProject": "Client: British Telecom | Project: Customer 360",
+      "summary": "Developed Customer 360 support views with search, filtering, sorting, pagination, multi-API aggregation, and legacy jQuery-to-React component migrations."
+    }
+  ],
+  "categories": ["All", "Frontend", "UI/UX Design", "Backend", "Cloud/DevOps"],
+  "skills": [
+    {
+      "id": 1,
+      "title": "React, TypeScript & State Architecture",
+      "category": "Frontend",
+      "level": "Expert",
+      "proficiency": 95,
+      "years": "7+ yrs",
+      "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=900&q=80",
+      "summary": "Building and scaling responsive web applications with React (16–18), TypeScript, JavaScript (ES6+), Redux & Redux Toolkit, React Query, Context, React Hook Form, and Formik.",
+      "tags": ["React 16–18", "TypeScript", "JavaScript (ES6+)", "Redux Toolkit", "React Query"],
+      "highlights": ["Led front-end development for Fiserv Unified Login using React 18, TypeScript, and Redux Toolkit.", "Improved performance through route-level code-splitting, lazy loading, memoization, and bundle optimization.", "Migrated legacy jQuery screens to reusable React components for British Telecom's Customer 360."],
+      "featuredProject": { "name": "Fiserv Unified Login (Infinite Computer Solutions)", "description": "Centralized authentication and access-management platform with threat-matrix monitoring grids and cross-tab session handling." }
+    },
+    {
+      "id": 2,
+      "title": "UI Systems, AEM & WCAG Accessibility",
+      "category": "UI/UX Design",
+      "level": "Expert",
+      "proficiency": 92,
+      "years": "7+ yrs",
+      "image": "https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=900&q=80",
+      "summary": "Design-system driven development with Material UI, Tailwind CSS, Bootstrap, Styled-Components, CSS Modules, Storybook, AEM components, Figma hand-off, and WCAG 2.1 / ARIA accessibility.",
+      "tags": ["Storybook", "Material UI", "Tailwind CSS", "AEM Components", "WCAG 2.1 / ARIA"],
+      "highlights": ["Designed a reusable component library documented in Storybook for consistent login, MFA, and error-state UI.", "Built author-configurable React components for AEM templates on the IG Public Website.", "Delivered WCAG 2.1 AA accessible and localized (i18n/l10n) interfaces with Core Web Vitals optimizations."],
+      "featuredProject": { "name": "IG Public Website (IG Infotech)", "description": "Author-configurable React + AEM trading pages with live pricing tables, charts, regional localization, and regulatory risk warnings." }
+    },
+    {
+      "id": 3,
+      "title": "Backend APIs, Authentication & Security",
+      "category": "Backend",
+      "level": "Advanced",
+      "proficiency": 90,
+      "years": "6+ yrs",
+      "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=80",
+      "summary": "Integrating REST, GraphQL, Axios/Fetch, and WebSockets alongside JWT, OAuth2, SSO, MFA flows, and role-based access control (RBAC) in regulated financial and enterprise domains.",
+      "tags": ["REST", "GraphQL", "OAuth2 / JWT / SSO", "MFA Flows", "RBAC"],
+      "highlights": ["Built OTP, device, and challenge/verification MFA journeys with session timeout and re-authentication states.", "Handled sensitive financial data with masked account views, strict session handling, and RBAC.", "Aggregated multiple backend APIs into unified customer panels with clear loading, empty, and error states."],
+      "featuredProject": { "name": "Retirement Hardships — T. Rowe Price (FIS)", "description": "Multi-step withdrawal request wizard and status timeline backed by secure REST services and enterprise security controls." }
+    },
+    {
+      "id": 4,
+      "title": "Testing, CI/CD & AI-Assisted Workflow",
+      "category": "Cloud/DevOps",
+      "level": "Advanced",
+      "proficiency": 88,
+      "years": "6+ yrs",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "summary": "Automated testing with Jest, React Testing Library, and Cypress; build tooling with Vite, Webpack, and Babel; CI/CD with GitHub Actions, Jenkins, Azure DevOps, and SonarQube; plus GitHub Copilot, Devin, and ChatGPT.",
+      "tags": ["Jest & RTL", "Cypress", "GitHub Actions / Jenkins", "SonarQube", "GitHub Copilot / Devin"],
+      "highlights": ["Cleared SonarQube quality and security gates with Jest and React Testing Library test coverage.", "Enforced ESLint, Prettier, Husky, and SonarQube quality gates across Agile/Scrum delivery teams.", "Uses GitHub Copilot, Devin, and ChatGPT daily for component scaffolding, unit-test generation, refactoring, and legacy code comprehension."],
+      "featuredProject": { "name": "Quality & Engineering Governance", "description": "Mentoring junior developers, running code reviews, and owning front-end standards, PR checklists, and release readiness." }
+    }
+  ]
+}
