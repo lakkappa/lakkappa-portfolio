@@ -10,19 +10,19 @@ export default function SkillCard({ skill, darkMode, onSelect, getCategoryIcon }
       }}
       role="button"
       tabIndex={0}
-      className={`group cursor-pointer rounded-2xl overflow-hidden border transition-all duration-300 hover:-translate-y-1.5 flex flex-col ${
+      className={`group cursor-pointer rounded-[1.35rem] overflow-hidden border transition-all duration-500 hover:-translate-y-2 flex flex-col ${
         darkMode
-          ? "bg-slate-900/90 border-slate-800 hover:border-indigo-500/50 hover:shadow-2xl hover:shadow-indigo-950/40"
-          : "bg-white border-slate-200 hover:border-indigo-400 hover:shadow-xl"
+          ? "bg-slate-900/75 border-white/[0.07] hover:border-indigo-400/40 hover:shadow-[0_24px_70px_-28px_rgba(99,102,241,0.55)]"
+          : "bg-white border-slate-200/80 hover:border-indigo-300 hover:shadow-[0_24px_70px_-28px_rgba(79,70,229,0.35)]"
       }`}
     >
-      <div className="relative h-48 overflow-hidden">
+      <div className="relative h-52 overflow-hidden">
         <img
           src={skill.image}
           alt={skill.title}
-          className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+          className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.06]"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-slate-950/95 via-slate-950/25 to-slate-950/10" />
 
         <span className="absolute top-3.5 left-3.5 inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-slate-950/75 text-white backdrop-blur-md border border-white/10">
           {getCategoryIcon(skill.category)}

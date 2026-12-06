@@ -8,6 +8,9 @@
     "avatar": "./profile.jpeg",
     "email": "luckypujari5@gmail.com",
     "phone": "+91 96861 34760",
+    "github": "https://github.com/lakkappa",
+    "linkedin": "https://www.linkedin.com/in/lakkappa-pujari-222a83146/",
+    "resumeUrl": "./lakkappa-resume.html",
     "education": "B.Tech in Computer Science & Engineering — M. S. Ramaiah Institute of Technology, Bengaluru (2018)",
     "stats": [
       { "label": "Experience", "value": "7+ Yrs" },

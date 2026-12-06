@@ -15,7 +15,20 @@ export default function SkillsSection({
   onSelectSkill,
 }) {
   return (
-    <section>
+    <section id="skills" className="scroll-mt-24">
+      <div className="flex items-end justify-between gap-6 mb-7">
+        <div>
+          <div className="flex items-center gap-2 text-indigo-400 text-xs font-bold uppercase tracking-[0.18em] mb-3">
+            <span className="w-8 h-px bg-indigo-500" />
+            Core expertise
+          </div>
+          <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight">Skills & capabilities</h2>
+        </div>
+        <span className={`hidden sm:block text-sm ${darkMode ? "text-slate-500" : "text-slate-400"}`}>
+          {filteredSkills.length} areas
+        </span>
+      </div>
+
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-10">
         <div className="flex items-center gap-2 overflow-x-auto pb-2 md:pb-0">
           {categories.map((category) => {

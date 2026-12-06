@@ -1,5 +1,5 @@
-import React, { useState } from "react";
-import { Code2, Server, Palette, Cloud, Layers } from "lucide-react";
+import React, { useEffect, useState } from "react";
+import { Code2, Server, Palette, Cloud, Layers, ArrowUp } from "lucide-react";
 import Header from "./components/Header.jsx";
 import Hero from "./components/Hero.jsx";
 import SkillsSection from "./components/SkillsSection.jsx";
@@ -11,10 +11,29 @@ import portfolioData from "./data/portfolio.json";
 const { profile: PROFILE_DATA, experience: EXPERIENCE_DATA, skills: SKILLS_DATA, categories: CATEGORIES } = portfolioData;
 
 export default function App() {
-  const [darkMode, setDarkMode] = useState(true);
+  const [darkMode, setDarkMode] = useState(() => {
+    const savedTheme = window.localStorage.getItem("theme");
+    return savedTheme ? savedTheme === "dark" : true;
+  });
   const [selectedCategory, setSelectedCategory] = useState("All");
   const [searchQuery, setSearchQuery] = useState("");
   const [activeSkill, setActiveSkill] = useState(null);
+  const [scrollProgress, setScrollProgress] = useState(0);
+
+  useEffect(() => {
+    window.localStorage.setItem("theme", darkMode ? "dark" : "light");
+  }, [darkMode]);
+
+  useEffect(() => {
+    const updateScrollProgress = () => {
+      const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+      setScrollProgress(scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0);
+    };
+
+    updateScrollProgress();
+    window.addEventListener("scroll", updateScrollProgress, { passive: true });
+    return () => window.removeEventListener("scroll", updateScrollProgress);
+  }, []);
 
   const filteredSkills = SKILLS_DATA.filter((skill) => {
     const matchesCategory =
@@ -46,10 +65,10 @@ export default function App() {
 
   return (
     <div
-      className={`min-h-screen transition-colors duration-300 font-sans ${
+      className={`min-h-screen transition-colors duration-300 font-sans overflow-hidden ${
         darkMode
-          ? "bg-slate-950 text-slate-100 selection:bg-indigo-500 selection:text-white"
-          : "bg-slate-50 text-slate-900 selection:bg-indigo-600 selection:text-white"
+          ? "app-shell bg-slate-950 text-slate-100 selection:bg-indigo-500 selection:text-white"
+          : "app-shell-light bg-slate-50 text-slate-900 selection:bg-indigo-600 selection:text-white"
       }`}
     >
       <Header
@@ -89,6 +108,25 @@ export default function App() {
           onClose={() => setActiveSkill(null)}
         />
       )}
+
+      {/* Back to Top Button */}
+      {scrollProgress > 0 && (
+        <div className="fixed bottom-4 right-4">
+          <button
+            onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+            className={`p-3 rounded-full transition-all duration-300 ${
+              darkMode
+                ? "bg-indigo-500 text-white shadow-md"
+                : "bg-indigo-100 text-indigo-700"
+            }`}
+            aria-label="Back to top"
+          >
+            <ArrowUp className="w-5 h-5" />
+          </button>
+        </div>
+      )}
+
+      <div className="fixed top-0 left-0 z-[60] h-1 bg-gradient-to-r from-indigo-500 via-violet-500 to-fuchsia-500 transition-[width]" style={{ width: `${scrollProgress}%` }} />
     </div>
   );
 }
